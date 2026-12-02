@@ -22,7 +22,6 @@ for (const [i, lang] of ['zh-CN', 'en'].entries()) {
   const page = (key) => pages[key][0];
   const sectionHead = (title, link = '') => `<div class="section-head"><h2>${title}</h2>${link}</div>`;
   const link = (href, label) => `<a class="text-link" href="${href}">${label} <span aria-hidden="true">↗</span></a>`;
-  const cv = `<a class="button" href="${asset(profile.resume)}" download>${tr('下载简历', 'Download CV (Chinese)')} <span aria-hidden="true">↓</span></a>`;
   const heading = (title, text) => `<div class="page-intro"><h1>${title}</h1><p>${text}</p></div>`;
   const picture = (image, alt = '', eager = false) =>
     `<img src="${asset('assets/media/' + image)}" alt="${alt}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
@@ -131,7 +130,7 @@ for (const [i, lang] of ['zh-CN', 'en'].entries()) {
         <h1 id="name">${name}</h1>
         <p class="name-alt" lang="${english ? 'zh-CN' : 'en'}">${tr('Ruijie Zhao', '赵睿洁')}</p>
         <p class="intro">${t(profile.intro)}</p>
-        <div class="actions"><a class="button primary" href="#selected">${tr('浏览精选作品', 'See selected work')} <span aria-hidden="true">↓</span></a>${cv}</div>
+        <div class="actions"><a class="button primary" href="#selected">${tr('浏览精选作品', 'See selected work')} <span aria-hidden="true">↓</span></a></div>
         <p class="contact-line"><a href="mailto:${profile.email}">${profile.email}</a> <span aria-hidden="true">/</span> <a href="https://github.com/sutinah12-hash">GitHub</a></p>
       </div>
       <figure class="portrait">${picture('portrait.webp', tr('赵睿洁肖像', 'Portrait of Ruijie Zhao'), true)}</figure>
